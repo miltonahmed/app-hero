@@ -1,7 +1,12 @@
+import { Hero } from "../Components/Hero/Hero"
+import StateSection from "../Components/State/StateSection"
 
 const Home = () => {
   return (
-    <div>Home</div>
+    <section>
+      <Hero/>
+      <StateSection/>
+    </section>
   )
 }
 
