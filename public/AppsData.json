@@ -1,0 +1,146 @@
+[
+  {
+    "image": "https://images.unsplash.com/photo-1611605698335-8b1c4f3fdf9a",
+    "title": "ChatMaster Pro",
+    "companyName": "Chatify Inc",
+    "id": 1,
+    "description": "A smart chat assistant app with AI features.",
+    "size": 45.2,
+    "reviews": 3200,
+    "ratingAvg": 4.7,
+    "downloads": 1250000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 1830 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1598970434795-0c54fe7c0642",
+    "title": "FitPulse",
+    "companyName": "Wellness Corp",
+    "id": 2,
+    "description": "Track your fitness, sleep, and nutrition easily.",
+    "size": 35.7,
+    "reviews": 1850,
+    "ratingAvg": 4.5,
+    "downloads": 540000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 550 },
+      { "name": "5 star", "count": 880 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9",
+    "title": "PhotoSnap",
+    "companyName": "SnapTech",
+    "id": 3,
+    "description": "High-end photo editing with filters and tools.",
+    "size": 52.1,
+    "reviews": 4200,
+    "ratingAvg": 4.8,
+    "downloads": 2200000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 1000 },
+      { "name": "5 star", "count": 2760 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1514516870926-20523d9a8b21",
+    "title": "CookBook",
+    "companyName": "Foodies LLC",
+    "id": 4,
+    "description": "Thousands of recipes and step-by-step cooking guides.",
+    "size": 28.4,
+    "reviews": 720,
+    "ratingAvg": 4.2,
+    "downloads": 85000,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 25 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 200 },
+      { "name": "5 star", "count": 405 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1605902711622-cfb43c44367f",
+    "title": "BudgetBuddy",
+    "companyName": "FinTech Labs",
+    "id": 5,
+    "description": "Manage your expenses and save money smarter.",
+    "size": 22.8,
+    "reviews": 1530,
+    "ratingAvg": 4.4,
+    "downloads": 430000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 850 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1603791452906-bb2f1f5c8d9f",
+    "title": "NewsNow",
+    "companyName": "MediaWorks",
+    "id": 6,
+    "description": "Latest news from around the world, personalized.",
+    "size": 30.5,
+    "reviews": 2100,
+    "ratingAvg": 4.3,
+    "downloads": 780000,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 350 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 925 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+    "title": "TravelGuide",
+    "companyName": "Explore Inc",
+    "id": 7,
+    "description": "Your pocket travel companion with maps and tips.",
+    "size": 40.2,
+    "reviews": 2450,
+    "ratingAvg": 4.6,
+    "downloads": 920000,
+    "ratings": [
+      { "name": "1 star", "count": 28 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 1352 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1584697964403-3278842ce92a",
+    "title": "StudyBuddy",
+    "companyName": "EduSoft",
+    "id": 8,
+    "description": "Smart flashcards, quizzes, and study tracker.",
+    "size": 18.9,
+    "reviews": 900,
+    "ratingAvg": 4.5,
+    "downloads": 310000,
+    "ratings": [
+      { "name": "1 star", "count": 15 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 395 }
+    ]
+  }
+]
